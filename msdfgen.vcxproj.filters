@@ -1,0 +1,230 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="core">
+      <UniqueIdentifier>{4E40957C-3A77-960D-E363-7C10CF79120F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ext">
+      <UniqueIdentifier>{7670880B-E279-887C-6BF5-9E7CD7FD937C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="msdfgen\core\Bitmap.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\Bitmap.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\BitmapRef.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\Contour.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\DistanceMapping.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\EdgeColor.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\EdgeHolder.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\MSDFErrorCorrection.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\Projection.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\Range.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\SDFTransformation.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\Scanline.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\Shape.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\ShapeDistanceFinder.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\ShapeDistanceFinder.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\SignedDistance.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\Vector2.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\YAxisOrientation.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\arithmetics.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\base.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\bitmap-interpolation.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\contour-combiners.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\convergent-curve-ordering.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\edge-coloring.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\edge-segments.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\edge-selectors.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\equation-solver.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\export-svg.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\generator-config.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\msdf-error-correction.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\pixel-conversion.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\rasterization.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\render-sdf.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\save-bmp.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\save-fl32.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\save-rgba.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\save-tiff.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\sdf-error-estimation.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\core\shape-description.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\ext\import-font.h">
+      <Filter>ext</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\ext\import-svg.h">
+      <Filter>ext</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\ext\resolve-shape-geometry.h">
+      <Filter>ext</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\ext\save-png.h">
+      <Filter>ext</Filter>
+    </ClInclude>
+    <ClInclude Include="msdfgen\msdfgen-ext.h" />
+    <ClInclude Include="msdfgen\msdfgen.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="msdfgen\core\Contour.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\DistanceMapping.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\EdgeHolder.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\MSDFErrorCorrection.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\Projection.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\Scanline.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\Shape.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\contour-combiners.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\convergent-curve-ordering.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\edge-coloring.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\edge-segments.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\edge-selectors.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\equation-solver.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\export-svg.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\msdf-error-correction.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\msdfgen.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\rasterization.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\render-sdf.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\save-bmp.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\save-fl32.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\save-rgba.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\save-tiff.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\sdf-error-estimation.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\core\shape-description.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\ext\import-font.cpp">
+      <Filter>ext</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\ext\import-svg.cpp">
+      <Filter>ext</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\ext\resolve-shape-geometry.cpp">
+      <Filter>ext</Filter>
+    </ClCompile>
+    <ClCompile Include="msdfgen\ext\save-png.cpp">
+      <Filter>ext</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

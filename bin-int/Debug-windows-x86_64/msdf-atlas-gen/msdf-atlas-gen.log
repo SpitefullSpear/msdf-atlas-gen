@@ -1,0 +1,53 @@
+﻿  FontGeometry.cpp
+D:\Repos\PixelSmith\PixelSmith\vendor\msdf-atlas-gen\msdfgen\core\base.h(7,10): error C1083: Cannot open include file: 'msdfgen/msdfgen-config.h': No such file or directory
+  (compiling source file 'msdf-atlas-gen/FontGeometry.cpp')
+  
+  GlyphGeometry.cpp
+D:\Repos\PixelSmith\PixelSmith\vendor\msdf-atlas-gen\msdfgen\core\base.h(7,10): error C1083: Cannot open include file: 'msdfgen/msdfgen-config.h': No such file or directory
+  (compiling source file 'msdf-atlas-gen/GlyphGeometry.cpp')
+  
+  GridAtlasPacker.cpp
+D:\Repos\PixelSmith\PixelSmith\vendor\msdf-atlas-gen\msdfgen\core\base.h(7,10): error C1083: Cannot open include file: 'msdfgen/msdfgen-config.h': No such file or directory
+  (compiling source file 'msdf-atlas-gen/GridAtlasPacker.cpp')
+  
+  Padding.cpp
+D:\Repos\PixelSmith\PixelSmith\vendor\msdf-atlas-gen\msdfgen\core\base.h(7,10): error C1083: Cannot open include file: 'msdfgen/msdfgen-config.h': No such file or directory
+  (compiling source file 'msdf-atlas-gen/Padding.cpp')
+  
+  TightAtlasPacker.cpp
+D:\Repos\PixelSmith\PixelSmith\vendor\msdf-atlas-gen\msdfgen\core\base.h(7,10): error C1083: Cannot open include file: 'msdfgen/msdfgen-config.h': No such file or directory
+  (compiling source file 'msdf-atlas-gen/TightAtlasPacker.cpp')
+  
+  artery-font-export.cpp
+D:\Repos\PixelSmith\PixelSmith\vendor\msdf-atlas-gen\msdfgen\core\base.h(7,10): error C1083: Cannot open include file: 'msdfgen/msdfgen-config.h': No such file or directory
+  (compiling source file 'msdf-atlas-gen/artery-font-export.cpp')
+  
+  bitmap-blit.cpp
+D:\Repos\PixelSmith\PixelSmith\vendor\msdf-atlas-gen\msdfgen\core\base.h(7,10): error C1083: Cannot open include file: 'msdfgen/msdfgen-config.h': No such file or directory
+  (compiling source file 'msdf-atlas-gen/bitmap-blit.cpp')
+  
+  charset-parser.cpp
+  csv-export.cpp
+D:\Repos\PixelSmith\PixelSmith\vendor\msdf-atlas-gen\msdfgen\core\base.h(7,10): error C1083: Cannot open include file: 'msdfgen/msdfgen-config.h': No such file or directory
+  (compiling source file 'msdf-atlas-gen/csv-export.cpp')
+  
+  glyph-generators.cpp
+D:\Repos\PixelSmith\PixelSmith\vendor\msdf-atlas-gen\msdfgen\core\base.h(7,10): error C1083: Cannot open include file: 'msdfgen/msdfgen-config.h': No such file or directory
+  (compiling source file 'msdf-atlas-gen/glyph-generators.cpp')
+  
+  image-encode.cpp
+D:\Repos\PixelSmith\PixelSmith\vendor\msdf-atlas-gen\msdfgen\core\base.h(7,10): error C1083: Cannot open include file: 'msdfgen/msdfgen-config.h': No such file or directory
+  (compiling source file 'msdf-atlas-gen/image-encode.cpp')
+  
+  json-export.cpp
+D:\Repos\PixelSmith\PixelSmith\vendor\msdf-atlas-gen\msdfgen\core\base.h(7,10): error C1083: Cannot open include file: 'msdfgen/msdfgen-config.h': No such file or directory
+  (compiling source file 'msdf-atlas-gen/json-export.cpp')
+  
+  main.cpp
+  shadron-preview-generator.cpp
+D:\Repos\PixelSmith\PixelSmith\vendor\msdf-atlas-gen\msdfgen\core\base.h(7,10): error C1083: Cannot open include file: 'msdfgen/msdfgen-config.h': No such file or directory
+  (compiling source file 'msdf-atlas-gen/shadron-preview-generator.cpp')
+  
+  size-selectors.cpp
+  utf8.cpp
+  Generating Code...

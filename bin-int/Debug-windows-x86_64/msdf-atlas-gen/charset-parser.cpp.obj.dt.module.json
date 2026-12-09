@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "D:\\Repos\\PixelSmith\\PixelSmith\\vendor\\msdf-atlas-gen\\bin-int\\Debug-windows-x86_64\\msdf-atlas-gen\\charset-parser.obj",
+            "outputs": [
+                "D:\\Repos\\PixelSmith\\PixelSmith\\vendor\\msdf-atlas-gen\\bin-int\\Debug-windows-x86_64\\msdf-atlas-gen\\charset-parser.cpp.obj.dt.module.json",
+                "D:\\Repos\\PixelSmith\\PixelSmith\\vendor\\msdf-atlas-gen\\bin-int\\Debug-windows-x86_64\\msdf-atlas-gen\\charset-parser.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
